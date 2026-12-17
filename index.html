@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zineb Yasmine Benchiheub — Full Stack &amp; AI/ML Engineer</title>
+<meta name="claude:search" content="Interactive personal portfolio of Zineb Yasmine Benchiheub, a final-year software engineering student at ESI Algiers looking for full stack, AI and machine learning opportunities. Animated single-page résumé site with an expandable timeline, project cards, a skills filter and light and dark themes. Also known as a developer CV website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#faf8f5;--fg:#1f1d1a;--muted:#6b665e;--line:#e4dfd7;--accent:#8a5a44;--card:#fffdfa;--glow:rgba(138,90,68,.16)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16150f;--fg:#ece8e1;--muted:#a09a8f;--line:#2f2c25;--accent:#d3a58b;--card:#1c1b15;--glow:rgba(211,165,139,.14)}}
+:root[data-theme="dark"]{--bg:#16150f;--fg:#ece8e1;--muted:#a09a8f;--line:#2f2c25;--accent:#d3a58b;--card:#1c1b15;--glow:rgba(211,165,139,.14)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;transition:background-color .4s,color .4s;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 40px}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:2px;width:0;background:var(--accent);z-index:40}
+#glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(520px circle at var(--x,50%) var(--y,20%),var(--glow),transparent 70%)}
+main,footer{position:relative;z-index:1}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:background-color .4s}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+.links{display:flex;gap:6px}
+.links a{color:var(--muted);font-size:14px;padding:6px 12px;border-radius:20px;transition:.25s}
+.links a:hover{color:var(--fg)}.links a.on{color:var(--fg);background:var(--line)}
+#theme{background:none;border:1px solid var(--line);color:var(--fg);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:15px;transition:transform .4s}
+#theme:hover{transform:rotate(25deg)}
+header{padding:130px 0 100px}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font:600 clamp(42px,9vw,96px)/1.03 "Cormorant Garamond",Georgia,serif;margin:0 0 22px}
+h1 span{display:inline-block}
+.type{font-size:24px;color:var(--fg);min-height:2em;margin:0 0 8px}
+.type b{font-weight:500;color:var(--accent)}
+.type i{display:inline-block;width:2px;height:1.1em;background:var(--accent);vertical-align:-3px;margin-left:2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{font-size:19px;color:var(--muted);max-width:700px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;border:1px solid var(--fg);color:var(--fg);padding:10px 22px;border-radius:30px;font-size:14px;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px);background:var(--fg);color:var(--bg)}
+.btn.p{background:var(--fg);color:var(--bg)}.btn.p:hover{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+section{padding:76px 0;border-top:1px solid var(--line)}
+h2{font:600 32px/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 6px}
+.hint{color:var(--muted);font-size:14px;margin:0 0 26px}
+.rv{transition:opacity .8s ease,transform .8s ease}
+.js .rv{opacity:0;transform:translateY(26px)}
+.js .rv.in{opacity:1;transform:none}
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.ti{position:relative;padding:0 0 10px 26px}
+.ti::before{content:"";position:absolute;left:-5px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--accent);transition:.3s}
+.ti.open::before,.ti:hover::before{background:var(--accent);transform:scale(1.3)}
+.head{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;width:100%;padding:12px 0;cursor:pointer}
+.head:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.head h3{margin:0;font-size:17px;font-weight:500;transition:color .25s}
+.head:hover h3{color:var(--accent)}
+.sub{color:var(--muted);font-size:14px}
+.when{font-size:13px;color:var(--muted);white-space:nowrap;display:flex;gap:10px;align-items:center}
+.when::after{content:"+";font-size:18px;line-height:1;transition:transform .35s;color:var(--accent)}
+.ti.open .when::after{transform:rotate(45deg)}
+.body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.ti.open .body{grid-template-rows:1fr}
+.body>div{overflow:hidden}
+.body p,.body ul{margin:0 0 10px;font-size:15px;max-width:72ch}
+ul{padding-left:18px}li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.tags span{font-size:12px;border:1px solid var(--line);color:var(--muted);padding:2px 10px;border-radius:20px}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px;perspective:900px}
+.card{background:var(--card);border:1px solid var(--line);padding:26px;border-radius:10px;transition:transform .2s ease-out,box-shadow .3s,border-color .3s;will-change:transform}
+.card:hover{border-color:var(--accent);box-shadow:0 18px 40px -22px rgba(0,0,0,.35)}
+.card h3{font:600 23px/1.25 "Cormorant Garamond",Georgia,serif;margin:0 0 8px}
+.card p{font-size:15px;margin:0 0 12px}
+.num{font:600 38px/1 "Cormorant Garamond",Georgia,serif;color:var(--accent)}
+.lab{font-size:13px;color:var(--muted);margin:2px 0 14px}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.fil button{background:none;border:1px solid var(--line);color:var(--muted);border-radius:30px;padding:6px 16px;font:inherit;font-size:14px;cursor:pointer;transition:.25s}
+.fil button:hover{color:var(--fg);border-color:var(--fg)}
+.fil button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+#chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid var(--line);background:var(--card);padding:6px 16px;border-radius:30px;font-size:14px;transition:opacity .35s,transform .35s,border-color .25s}
+.chip:hover{border-color:var(--accent);transform:translateY(-2px)}
+.chip.dim{opacity:.18;transform:scale(.94)}
+.meta{margin-top:24px;color:var(--muted);font-size:14px}
+.big{font:600 clamp(24px,5vw,36px)/1.3 "Cormorant Garamond",Georgia,serif;margin:0 0 22px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:14px}
+@media (max-width:620px){.wrap{padding:0 18px}nav .wrap{height:54px}.links{gap:0}.links a:first-child{display:none}.links a{padding:6px 8px;font-size:13px}.head{flex-direction:column;gap:2px}header{padding-top:56px}.card{padding:22px}.cta .btn{flex:1 1 auto;text-align:center}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar"></div><div id="glow"></div>
+<nav><div class="wrap">
+<div class="links"><a href="#top">Home</a><a href="#experience">Journey</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+<button id="theme" type="button" aria-label="Toggle light and dark theme">☾</button>
+</div></nav>
+
+<main>
+<div class="wrap">
+<header id="top">
+<p class="eyebrow rv">Full Stack · AI · Machine Learning</p>
+<h1 id="name" aria-label="Zineb Yasmine Benchiheub">Zineb Yasmine Benchiheub</h1>
+<p class="type rv">I build <b id="tw">full stack applications</b><i></i></p>
+<p class="lead rv">Software engineering student at ESI, Algiers. I pair solid engineering foundations with a growing focus on machine learning, and my final year project applies LLMs to extract structured clinical rules from medical guidelines.</p>
+<div class="cta rv"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="#projects">See my work</a></div>
+</header>
+
+<section id="experience">
+<h2 class="rv">Journey</h2>
+<p class="hint rv">Click an item to expand it.</p>
+<div class="tl rv">
+<div class="ti open"><button class="head" type="button"><div><h3>Final Year Project — LLM-Assisted Clinical Rule Extraction</h3><div class="sub">Massar Sihati research project (CDTA) · CDSS Knowledge Base</div></div><span class="when">Sept. 2026 – May 2027</span></button>
+<div class="body"><div><ul><li>Developing an LLM-assisted approach to extract structured, computable clinical rules from hypertension guidelines (ISH 2020, ESH 2023).</li><li>Defining a clinical-rule representation and evaluating extracted rules against an annotated reference subset, with error analysis.</li><li>Addressing the legal, ethical and safety framework of LLM use in healthcare.</li></ul></div></div></div>
+
+<div class="ti"><button class="head" type="button"><div><h3>Samsung Innovation Campus — AI Program</h3><div class="sub">Collaboration between ESI and Samsung</div></div><span class="when">Sept. 2026 – Jan. 2027</span></button>
+<div class="body"><div><p>Structured AI curriculum culminating in a capstone project on a real-world problem and a Samsung certification.</p></div></div></div>
+
+<div class="ti"><button class="head" type="button"><div><h3>Software Development Intern</h3><div class="sub">Air Algérie — DSI, Algiers</div></div><span class="when">September 2025</span></button>
+<div class="body"><div><p>Designed and built a full-stack web application to manage IT material requests, with request submission, status tracking and an admin validation workflow.</p><div class="tags"><span>React.js</span><span>Spring Boot</span><span>MySQL</span><span>REST API</span></div></div></div></div>
+
+<div class="ti"><button class="head" type="button"><div><h3>Communication Team Member</h3><div class="sub">School of AI Algiers (SOAI)</div></div><span class="when">2024 – Present</span></button>
+<div class="body"><div><p>Event promotion, content creation and community engagement for a leading AI student club.</p></div></div></div>
+
+<div class="ti"><button class="head" type="button"><div><h3>Software Engineering, ESI</h3><div class="sub">Higher National School of Computer Science, Algiers</div></div><span class="when">2022 – 2027</span></button>
+<div class="body"><div><p>Software Engineering, Design Patterns, Advanced Databases, Computer Networks, Virtualization &amp; Cloud, Big Data Mining and HPC.</p></div></div></div>
+
+<div class="ti"><button class="head" type="button"><div><h3>Discovery Internship</h3><div class="sub">Air Algérie — DSI, Algiers</div></div><span class="when">July 2023</span></button>
+<div class="body"><div><p>Explored IT infrastructure, network administration and information systems management.</p></div></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="rv">Selected Projects</h2>
+<p class="hint rv">Hover a card to tilt it.</p>
+<div class="projects">
+<article class="card rv"><h3>LLM Comparison for Text Summarization</h3>
+<div class="num" data-to="0.377" data-d="3">0</div><div class="lab">best ROUGE-1 score (BART)</div>
+<p>Benchmark of BART, T5, DistilBART and PEGASUS-XSum on CNN/DailyMail, scored with ROUGE and inference speed on 50 articles. DistilBART gave the best trade-off, 35% faster.</p>
+<div class="tags"><span>Python</span><span>HuggingFace</span><span>PyTorch</span><span>Pandas</span></div>
+<a href="https://github.com/ZinebYasmine" target="_blank" rel="noopener">View on GitHub →</a></article>
+<article class="card rv"><h3>Lunar Lander — Deep Q-Network</h3>
+<div class="num" data-to="247.8" data-d="1">0</div><div class="lab">average reward, above the +200 threshold</div>
+<p>Reinforcement learning agent that lands a spacecraft autonomously, using policy and target networks with experience replay on LunarLander-v3.</p>
+<div class="tags"><span>Python</span><span>PyTorch</span><span>Gymnasium</span><span>Matplotlib</span></div>
+<a href="https://github.com/ZinebYasmine" target="_blank" rel="noopener">View on GitHub →</a></article>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="rv">Skills</h2>
+<p class="hint rv">Pick a category to highlight it.</p>
+<div class="fil rv" id="fil"></div>
+<div id="chips" class="rv"></div>
+<p class="meta rv">Arabic (native) · French (fluent) · English (fluent)</p>
+</section>
+
+<section id="contact">
+<p class="big rv">Open to opportunities in full stack development, AI and machine learning.</p>
+<div class="cta rv"><a class="btn p" href="mailto:b.zinebyasmine@gmail.com">Email</a><a class="btn" href="https://github.com/ZinebYasmine" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/benchiheub-zineb-yasmine-7b0981340" target="_blank" rel="noopener">LinkedIn</a></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Zineb Yasmine Benchiheub</div></footer>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,root=document.documentElement;
+
+/* theme */
+var tb=$('#theme');
+function dark(){var t=root.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function icon(){tb.textContent=dark()?'☀':'☾'}icon();
+tb.onclick=function(){root.setAttribute('data-theme',dark()?'light':'dark');icon()};
+
+/* scroll progress */
+var bar=$('#bar');
+function prog(){var h=root.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%'}
+addEventListener('scroll',prog,{passive:true});prog();
+
+/* cursor glow */
+var g=$('#glow');
+addEventListener('pointermove',function(e){g.style.setProperty('--x',e.clientX+'px');g.style.setProperty('--y',e.clientY+'px')},{passive:true});
+
+/* typewriter */
+var words=['full stack applications','machine learning systems','LLM-powered tools','things that ship'],tw=$('#tw'),wi=0,ci=0,del=false;
+function tick(){
+  var w=words[wi];
+  ci+=del?-1:1;tw.textContent=w.slice(0,ci);
+  var d=del?35:70;
+  if(!del&&ci===w.length){d=1600;del=true}
+  else if(del&&ci===0){del=false;wi=(wi+1)%words.length;d=350}
+  setTimeout(tick,d);
+}
+if(!rm){tw.textContent='';tick()}
+
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){
+    var sib=$$('.rv').filter(function(n){return n.parentNode===e.target.parentNode});
+    e.target.style.transitionDelay=Math.min(sib.indexOf(e.target),4)*90+'ms';
+    e.target.classList.add('in');io.unobserve(e.target);
+    $$('.num',e.target).forEach(count);
+  }})},{threshold:.15});
+$$('.rv').forEach(function(n){io.observe(n)});
+
+/* counters */
+function count(n){
+  var to=parseFloat(n.dataset.to),d=+n.dataset.d,t0=performance.now();
+  if(rm){n.textContent=to.toFixed(d);return}
+  (function f(t){var p=Math.min((t-t0)/1400,1),e=1-Math.pow(1-p,3);
+    n.textContent=(to*e).toFixed(d);if(p<1)requestAnimationFrame(f)})(t0);
+}
+
+/* active nav */
+var links=$$('.links a'),secs=['top','experience','projects','skills','contact'].map(function(id){return document.getElementById(id)});
+var so=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(function(s){so.observe(s)});
+
+/* accordion */
+$$('.head').forEach(function(b){b.onclick=function(){b.parentNode.classList.toggle('open')}});
+
+/* card tilt */
+if(!rm&&matchMedia('(hover:hover)').matches){$$('.card').forEach(function(c){
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    c.style.transform='rotateY('+x*7+'deg) rotateX('+(-y*7)+'deg) translateY(-4px)'});
+  c.addEventListener('pointerleave',function(){c.style.transform=''});
+})}
+
+/* skills filter */
+var S={
+ 'Full Stack':['React.js','Spring Boot','Django','JavaScript','HTML/CSS','REST APIs','MySQL','MongoDB','Firebase'],
+ 'AI & ML':['PyTorch','HuggingFace','LLMs','Reinforcement Learning','Pandas','Matplotlib','Jupyter'],
+ 'Languages':['Python','Java','JavaScript','C','SQL'],
+ 'Tools & Systems':['Git','GitHub','VS Code','Google Colab','Linux','Virtualization','Cloud','HPC']
+},fil=$('#fil'),chips=$('#chips'),cats=['All'].concat(Object.keys(S));
+cats.forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c;if(c==='All')b.className='on';
+  b.onclick=function(){$$('#fil button').forEach(function(x){x.classList.toggle('on',x===b)});
+    $$('.chip').forEach(function(ch){ch.classList.toggle('dim',c!=='All'&&ch.dataset.c.split('|').indexOf(c)<0)})};
+  fil.appendChild(b)});
+var all={};Object.keys(S).forEach(function(c){S[c].forEach(function(s){all[s]=(all[s]?all[s]+'|':'')+c})});
+Object.keys(all).forEach(function(s){var d=document.createElement('span');d.className='chip';d.textContent=s;d.dataset.c=all[s];chips.appendChild(d)});
+})();
+</script>
+</body>
+</html>
